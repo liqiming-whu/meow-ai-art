@@ -1,10 +1,21 @@
 <h1 align="center">AI角色图集成年版 · 写实漫画</h1>
 
 <p align="center">
-  <a href="../README.md">返回图集</a>　✦　<a href="../adult/portraits/">透明立绘</a>　✦　<a href="../adult/avatars/">角色头像</a>
+  <a href="avatars/Astra.png" title="OpenAI GPT-Astra 群星"><img src="../docs/previews/manhua/avatars/Astra.webp" width="11%" alt="Astra 写实版头像"></a>
+  <a href="avatars/Fable.png" title="Anthropic Claude-Fable 寓言"><img src="../docs/previews/manhua/avatars/Fable.webp" width="11%" alt="Fable 写实版头像"></a>
+  <a href="avatars/Gemini.png" title="DeepMind Gemini-Carbon 碳"><img src="../docs/previews/manhua/avatars/Gemini.webp" width="11%" alt="Gemini 写实版头像"></a>
+  <a href="avatars/Grok.png" title="xAI Grok 洞察"><img src="../docs/previews/manhua/avatars/Grok.webp" width="11%" alt="Grok 写实版头像"></a>
+  <a href="avatars/DeepSeek.png" title="深度求索 DeepSeek"><img src="../docs/previews/manhua/avatars/DeepSeek.webp" width="11%" alt="DeepSeek 写实版头像"></a>
+  <a href="avatars/Kimi.png" title="月之暗面 Kimi"><img src="../docs/previews/manhua/avatars/Kimi.webp" width="11%" alt="Kimi 写实版头像"></a>
+  <a href="avatars/GLM.png" title="智谱华章 GLM"><img src="../docs/previews/manhua/avatars/GLM.webp" width="11%" alt="GLM 写实版头像"></a>
+  <a href="avatars/Qwen.png" title="通义千问 Qwen"><img src="../docs/previews/manhua/avatars/Qwen.webp" width="11%" alt="Qwen 写实版头像"></a>
 </p>
 
-<p align="center">点击画面查看 1024 × 1536 的 PNG 原图。</p>
+<p align="center">
+  <a href="../README.md">返回图集</a>　✦　<a href="avatars/">写实版头像</a>　✦　<a href="../adult/portraits/">原版立绘</a>　✦　<a href="../adult/avatars/">原版头像</a>
+</p>
+
+<p align="center">点击图片查看 PNG 原图。全身插画为 1024 × 1536，方形头像为 384 × 384。</p>
 
 | OpenAI GPT-Astra 群星 | Anthropic Claude-Fable 寓言 |
 | :---: | :---: |
@@ -28,7 +39,7 @@
 
 ## 原作与许可
 
-角色原作来自 [《AI 算法对抗大赛》](https://github.com/chen-006/meow-ai-arena)。本页八幅写实漫画及其预览图的二创部分采用 [MITNC-1.0](../LICENSE-MITNC-1.0)，原作素材沿用 [MIT](../LICENSE)。
+角色原作来自 [《AI 算法对抗大赛》](https://github.com/chen-006/meow-ai-arena)。本页八位角色（含 Fable）的写实漫画、[方形头像](avatars/)及对应预览图的二创部分采用 [MITNC-1.0](../LICENSE-MITNC-1.0)，原作素材沿用 [MIT](../LICENSE)。
 
 **角色形象设计参考**　小叶子XIYZ（B 站）<br>
 **美术和制作**　喵了个猫了个咪了个猫

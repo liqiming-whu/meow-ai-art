@@ -7,12 +7,25 @@
 </p>
 
 <p align="center">
+  <a href="manhua/avatars/Astra.png" title="OpenAI GPT-Astra 群星"><img src="docs/previews/manhua/avatars/Astra.webp" width="11%" alt="Astra 写实版头像"></a>
+  <a href="manhua/avatars/Fable.png" title="Anthropic Claude-Fable 寓言"><img src="docs/previews/manhua/avatars/Fable.webp" width="11%" alt="Fable 写实版头像"></a>
+  <a href="manhua/avatars/Gemini.png" title="DeepMind Gemini-Carbon 碳"><img src="docs/previews/manhua/avatars/Gemini.webp" width="11%" alt="Gemini 写实版头像"></a>
+  <a href="manhua/avatars/Grok.png" title="xAI Grok 洞察"><img src="docs/previews/manhua/avatars/Grok.webp" width="11%" alt="Grok 写实版头像"></a>
+  <a href="manhua/avatars/DeepSeek.png" title="深度求索 DeepSeek"><img src="docs/previews/manhua/avatars/DeepSeek.webp" width="11%" alt="DeepSeek 写实版头像"></a>
+  <a href="manhua/avatars/Kimi.png" title="月之暗面 Kimi"><img src="docs/previews/manhua/avatars/Kimi.webp" width="11%" alt="Kimi 写实版头像"></a>
+  <a href="manhua/avatars/GLM.png" title="智谱华章 GLM"><img src="docs/previews/manhua/avatars/GLM.webp" width="11%" alt="GLM 写实版头像"></a>
+  <a href="manhua/avatars/Qwen.png" title="通义千问 Qwen"><img src="docs/previews/manhua/avatars/Qwen.webp" width="11%" alt="Qwen 写实版头像"></a>
+</p>
+
+<p align="center">
   <a href="#写实版"><strong>写实版</strong></a>　✦　<a href="#原版"><strong>原版</strong></a>　✦　<a href="#原作与许可"><strong>原作与许可</strong></a>　✦　<a href="INDEX.md">原始素材索引</a>
 </p>
 
 ## 写实版
 
-八幅带场景的全身写实漫画。点击画面查看 1024 × 1536 的 PNG 原图，或[单独浏览写实版](manhua/README.md)。
+[全身插画](manhua/README.md) · [全部写实版头像](manhua/avatars/)
+
+点击插画可查看 1024 × 1536 的 PNG 原图，点击页首头像可查看 384 × 384 的方形 PNG。
 
 | OpenAI GPT-Astra 群星 | Anthropic Claude-Fable 寓言 |
 | :---: | :---: |
@@ -82,7 +95,7 @@
 
 | 版本 | 适用范围 | 许可 |
 | --- | --- | --- |
-| 写实版 | [全部八幅场景插画](manhua/)的二创部分，含 [Fable《落笔之前》](manhua/Fable.png) | [MITNC-1.0](LICENSE-MITNC-1.0) |
+| 写实版 | 八位角色的[场景插画](manhua/)和[方形头像](manhua/avatars/)的二创部分，含 [Fable](manhua/Fable.png) | [MITNC-1.0](LICENSE-MITNC-1.0) |
 | 原版 | 除 Fable 外，[透明立绘](adult/portraits/)和[头像](adult/avatars/)的二创部分 | [MITNC-1.0](LICENSE-MITNC-1.0) |
 | 原版 | Fable 的[透明立绘](adult/portraits/Fable.png)和[头像](adult/avatars/Fable.png) | [MIT](LICENSE) |
 | 原始素材 | [节目原作素材](INDEX.md) | [MIT](LICENSE) |
