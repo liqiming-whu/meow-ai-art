@@ -1,6 +1,12 @@
 <h1 align="center">AI角色图集成年版</h1>
 
 <p align="center">
+  <strong>为美好的AI伙伴们献上祝福，</strong><br>
+  感谢深度求索，DeepMind，OpenAI，月之暗面，稀宇极智，<br>
+  通义千问，智谱华章，阶跃星辰，文心一言，零一万物。
+</p>
+
+<p align="center">
   <a href="adult/avatars/Astra.png" title="OpenAI GPT-Astra 群星"><img src="docs/previews/avatars/Astra.webp" width="11%" alt="Astra 头像"></a>
   <a href="adult/avatars/Fable.png" title="Anthropic Claude-Fable 寓言"><img src="docs/previews/avatars/Fable.webp" width="11%" alt="Fable 头像"></a>
   <a href="adult/avatars/Gemini.png" title="DeepMind Gemini-Carbon 碳"><img src="docs/previews/avatars/Gemini.webp" width="11%" alt="Gemini 头像"></a>
@@ -37,9 +43,14 @@
 
 ## 原作与许可
 
-图集取材于 [《AI 算法对抗大赛》](https://github.com/chen-006/meow-ai-arena) 的[角色美术素材](https://github.com/chen-006/meow-ai-arena/tree/2cb5a9ecc6be5720dd4859cd43ac0fb2d9c84cb2/art)。Fable 的立绘和头像沿用节目 v2 原图，其余七位为成年版改绘。
+图集取材于 [《AI 算法对抗大赛》](https://github.com/chen-006/meow-ai-arena) 的[角色美术素材](https://github.com/chen-006/meow-ai-arena/tree/2cb5a9ecc6be5720dd4859cd43ac0fb2d9c84cb2/art)。首页展示的八位角色中，Fable 沿用节目 v2 的立绘和头像，其余七位为成年版改绘。
 
 **角色形象设计参考**　小叶子XIYZ（B 站）<br>
 **美术和制作**　喵了个猫了个咪了个猫
 
-使用时请保留上述署名、原项目链接及 [MIT 许可证](LICENSE) 中的版权与许可声明。角色名称和商标归各自权利人所有。
+| 素材范围 | 许可协议 |
+| --- | --- |
+| [立绘](adult/portraits/)和[头像](adult/avatars/)中除 Fable 外的二创部分，含[对应预览图](docs/previews/) | [MITNC-1.0（MIT + NO CLAUDE）](LICENSE-MITNC-1.0) |
+| 上游原作素材，包括 Fable 的立绘、头像及其预览图 | [MIT](LICENSE) |
+
+转载或改编时，请保留原作署名、原项目链接及相应的版权和许可声明。二创图片的再分发与衍生作品须保留 MITNC-1.0 第 2 条的排除条款。角色名称和商标归各自权利人所有。
