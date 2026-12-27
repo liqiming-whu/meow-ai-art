@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>为美好的AI伙伴们献上祝福，</strong><br>
-  感谢深度求索，DeepMind，OpenAI，月之暗面，稀宇极智，<br>
+  感谢深度求索，DeepMind，OpenAI，xAI，月之暗面，稀宇极智，<br>
   通义千问，智谱华章，阶跃星辰，文心一言，零一万物。
 </p>
 
