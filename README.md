@@ -95,7 +95,7 @@
 
 | 版本 | 适用范围 | 许可 |
 | --- | --- | --- |
-| 写实版 | 八位角色的[场景插画](manhua/)和[方形头像](manhua/avatars/)的二创部分，含 [Fable](manhua/Fable.png) | [MITNC-1.0](LICENSE-MITNC-1.0) |
+| 写实版 | 全部[场景插画](manhua/)和[方形头像](manhua/avatars/)的二创部分，含 [Fable](manhua/Fable.png) | [MITNC-1.0](LICENSE-MITNC-1.0) |
 | 原版 | 除 Fable 外，[透明立绘](adult/portraits/)和[头像](adult/avatars/)的二创部分 | [MITNC-1.0](LICENSE-MITNC-1.0) |
 | 原版 | Fable 的[透明立绘](adult/portraits/Fable.png)和[头像](adult/avatars/Fable.png) | [MIT](LICENSE) |
 | 原始素材 | [节目原作素材](INDEX.md) | [MIT](LICENSE) |

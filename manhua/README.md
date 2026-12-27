@@ -37,9 +37,26 @@
 | [![GLM 在晨曦中的研究室端着咖啡，黑猫趴在窗台上](../docs/previews/manhua/GLM.webp)](GLM.png) | [![Qwen 在江南水榭手持团扇，身后的石桥也绣在裙上](../docs/previews/manhua/Qwen.webp)](Qwen.png) |
 | 《清晨的咖啡》 | 《白梅照水》 |
 
+<details>
+<summary><strong>特别收录 · OpenAI GPT63《星落湖畔》</strong></summary>
+
+<p align="center">
+  <a href="GPT63.png"><img src="../docs/previews/manhua/GPT63.webp" width="420" alt="GPT63 身着白金星纹礼服，在极光映照的湖畔托起一颗星"></a>
+</p>
+
+<p align="center">
+  <a href="avatars/GPT63.png"><img src="../docs/previews/manhua/avatars/GPT63.webp" width="96" alt="GPT63 写实版头像"></a>
+</p>
+
+<p align="center">
+  <a href="GPT63.png">写实版全身图</a>　·　<a href="avatars/GPT63.png">写实版头像</a>　·　<a href="../adult/portraits/GPT63.png">透明立绘</a>　·　<a href="../adult/avatars/GPT63.png">原版头像</a>
+</p>
+
+</details>
+
 ## 原作与许可
 
-角色原作来自 [《AI 算法对抗大赛》](https://github.com/chen-006/meow-ai-arena)。本页八位角色（含 Fable）的写实漫画、[方形头像](avatars/)及对应预览图的二创部分采用 [MITNC-1.0](../LICENSE-MITNC-1.0)，原作素材沿用 [MIT](../LICENSE)。
+角色原作来自 [《AI 算法对抗大赛》](https://github.com/chen-006/meow-ai-arena)。本目录中全部写实漫画、[方形头像](avatars/)及对应预览图的二创部分（含 Fable 和 GPT63）采用 [MITNC-1.0](../LICENSE-MITNC-1.0)，原作素材沿用 [MIT](../LICENSE)。
 
 **角色形象设计参考**　小叶子XIYZ（B 站）<br>
 **美术和制作**　喵了个猫了个咪了个猫
