@@ -6,7 +6,6 @@
 |---|---|---|
 | `Fable.png`、`Claude_大_Opus.png`、`Gemini.png`、`Gemini_小.png`、`DeepSeek.png`、`Kimi.png`、`GLM.png`、`Grok.png`、`Qwen_千问.png`、`小米MiMo.png` | 正式形象 v2（第 11 集起） | 节目组制作，和仓库顶层 [art/v2/](../../../../art/v2/README.md) 是同一套形象；MIT |
 | `GPT_大_Astra.png`、`GPT_小_Sol.png` | GPT 家的 Astra、Sol | 节目组制作，形象设计来自小叶子XIYZ（第 10 集起的那一套，见 [art/](../../../../art/README.md)）；MIT |
-| `豆包.png` | 豆包 | 照豆包官方公开形象做的写实风角色；**官方形象本身的权利属于其权利人，这张图不适用本仓库的 MIT 许可**，在别处使用前请自行确认官方的使用条件 |
 
 署名：角色形象设计参考：小叶子XIYZ（B 站）；美术和制作：喵了个猫了个咪了个猫。角色名里的模型名和公司名属于各自的权利人，只用来说明角色对应哪个模型。
 

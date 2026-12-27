@@ -1,6 +1,6 @@
 # 角色索引
 
-[返回首页](README.md) · [经典版表情总览](art/expressions/预览_总览.jpg) · [v2 表情总览](art/v2/expressions/总览.jpg) · [职场装总览](art/outfits/elevator/差分总览.jpg) · [武将总览](art/outfits/mingjiangsha/总览.jpg)
+[返回首页](README.md) · [经典版表情总览](art/expressions/预览_总览.jpg) · [v2 表情总览](art/v2/expressions/总览.jpg) · [职场装总览](art/outfits/elevator/预览.md) · [武将总览](art/outfits/mingjiangsha/预览.md)
 
 点击立绘或头像可直接打开原图。表情链接会打开整套差分目录。空栏表示该版本没有单独交付对应文件。
 
@@ -29,7 +29,6 @@
 | 千问 · Qwen | [经典](art/portraits/千问_大.png) · [v2](art/v2/portraits/Qwen.png) | [经典](art/expressions/千问_大/) · [v2](art/v2/expressions/Qwen/) | [方](art/expressions/千问_大/头像_方.png) · [圆](art/expressions/千问_大/头像_圆.png) · [v2](art/v2/expressions/Qwen/头像.png) | [回旋镖](boomerang-team/web-play/public/img/avatars/ep11/qwen.webp) · [武林大会](fight/web-play/public/img/avatars/ep15/qwen.webp) |
 | MiMo | [经典](art/portraits/MiMo_大.png) · [v2](art/v2/portraits/MiMo.png) | [经典](art/expressions/MiMo_大/) · [v2](art/v2/expressions/MiMo/) | [方](art/expressions/MiMo_大/头像_方.png) · [圆](art/expressions/MiMo_大/头像_圆.png) · [v2](art/v2/expressions/MiMo/头像.png) | [回旋镖](boomerang-team/web-play/public/img/avatars/ep11/mimo.webp) · [武林大会](fight/web-play/public/img/avatars/ep15/mimo.webp) |
 | 文心 · Ernie | [经典](art/portraits/文心_大.png) · [v2](art/v2/portraits/Ernie.png) | [经典](art/expressions/文心_大/) · [v2](art/v2/expressions/Ernie/) | [方](art/expressions/文心_大/头像_方.png) · [圆](art/expressions/文心_大/头像_圆.png) · [v2](art/v2/expressions/Ernie/头像.png) | — |
-| 豆包 · 节目衍生 | — | [v2](art/v2/expressions/Doubao/) | — | — |
 | 军需官 | [经典](art/portraits/军需官.png) | [经典](art/expressions/军需官/) | [方](art/expressions/军需官/头像_方.png) · [圆](art/expressions/军需官/头像_圆.png) | — |
 | MiniMax | [v2](art/v2/portraits/MiniMax.png) | [v2](art/v2/expressions/MiniMax/) | — | [武林大会](fight/web-play/public/img/avatars/ep15/minimax.webp) |
 | Mistral | [v2](art/v2/portraits/Mistral.png) | [v2](art/v2/expressions/Mistral/) | — | [武林大会](fight/web-play/public/img/avatars/ep15/mistral.webp) |
@@ -71,7 +70,6 @@
 | Kimi | [立绘](art/outfits/elevator/Kimi/Kimi_格子衫.png) · [表情](art/outfits/elevator/Kimi/格子衫/) | [立绘](art/outfits/elevator/Kimi/Kimi_西装.png) · [表情](art/outfits/elevator/Kimi/西装/) |
 | MiniMax | [立绘](art/outfits/elevator/MiniMax/MiniMax_格子衫.png) · [表情](art/outfits/elevator/MiniMax/格子衫/) | [立绘](art/outfits/elevator/MiniMax/MiniMax_西装.png) · [表情](art/outfits/elevator/MiniMax/西装/) |
 | 阶跃 | [立绘](art/outfits/elevator/阶跃/阶跃_格子衫.png) · [表情](art/outfits/elevator/阶跃/格子衫/) | [立绘](art/outfits/elevator/阶跃/阶跃_西装.png) · [表情](art/outfits/elevator/阶跃/西装/) |
-| 豆包 | [立绘](art/outfits/elevator/豆包/豆包_格子衫.png) · [表情](art/outfits/elevator/豆包/格子衫/) | [立绘](art/outfits/elevator/豆包/豆包_西装.png) · [表情](art/outfits/elevator/豆包/西装/) |
 
 ## 名将杀
 
@@ -84,6 +82,5 @@
 | Kimi | [关羽](art/outfits/mingjiangsha/第1局/关羽/) | [姜维](art/outfits/mingjiangsha/第2局/姜维/) | [张飞](art/outfits/mingjiangsha/黄巾局/张飞/) | [田单](art/outfits/mingjiangsha/黄巾局/田单/) |
 | GLM | [吕布](art/outfits/mingjiangsha/第1局/吕布/) | [孙权](art/outfits/mingjiangsha/第2局/孙权/) | [貂蝉](art/outfits/mingjiangsha/黄巾局/貂蝉/) | [霍去病](art/outfits/mingjiangsha/黄巾局/霍去病/) |
 | MiniMax | [貂蝉](art/outfits/mingjiangsha/第1局/貂蝉/) | [子婴](art/outfits/mingjiangsha/第2局/子婴/) | [霍去病](art/outfits/mingjiangsha/黄巾局/霍去病/) | [貂蝉](art/outfits/mingjiangsha/黄巾局/貂蝉/) |
-| 豆包 | [张辽](art/outfits/mingjiangsha/第1局/张辽/) | [曹操](art/outfits/mingjiangsha/第2局/曹操/) | [项羽](art/outfits/mingjiangsha/黄巾局/项羽/) | [项羽](art/outfits/mingjiangsha/黄巾局/项羽/) |
 
 黄巾局同一武将的不同扮演者共用一个目录，文件名标出角色。另见[蒙面动作](art/outfits/mingjiangsha/黄巾局/蒙面动作/)与[片头人物分层](art/outfits/mingjiangsha/片头/)。

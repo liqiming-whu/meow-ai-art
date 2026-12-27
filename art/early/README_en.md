@@ -6,7 +6,7 @@ Transparent full-body portraits of the original characters designed by the show 
 
 **Credit**: Character design reference: 小叶子XIYZ (Bilibili); art and production: 喵了个猫了个咪了个猫. Please include these two lines and a link to this repository when you use them.
 
-**Not included**: The older episode 1–9 character designs by Bilibili creator **ZipZipPipe** (old artwork for Opus, Gemini, DeepSeek, Qwen, GLM, Grok and Kimi) and 小叶子XIYZ's original turnaround sheets are not covered by this repository's MIT license and are **strictly excluded** from this directory. Doubao is ByteDance's official open character and its original portrait is not included here (only the show's derivative expression sheet is included under [../v2/expressions/Doubao/](../v2/expressions/Doubao/)).
+**Not included**: The older episode 1–9 character designs by Bilibili creator **ZipZipPipe** (old artwork for Opus, Gemini, DeepSeek, Qwen, GLM, Grok and Kimi) and 小叶子XIYZ's original turnaround sheets are not covered by this repository's MIT license and are **strictly excluded** from this directory.
 
 Model and company names in character names belong to their owners and only indicate which model a character stands for; they do not imply endorsement by or involvement of those companies.
 

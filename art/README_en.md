@@ -106,15 +106,15 @@ The scripts read and write under the current directory; output folders can be ch
 
 ## v2 character art (episode 11 on)
 
-From episode 11 (*Boomerang Brawl*) on, ten regular characters use the redesigned "v2" art, later joined by the Episode 13 and Episode 15 casts (Haiku, Sonnet, Luna, Terra, MiniMax, Motif, Cohere, K2, Sarvam, Mistral, Helium, Opus56), the new GPT-6.3 design (Astra63), and the show's derivative expression set for Doubao in [v2/](v2/README_en.md) (**Doubao / 豆包: rights to the original character belong to its rights holder; this repository contains only the show's derivative expression set**). The episode-10 set in this folder is unchanged.
+From episode 11 (*Boomerang Brawl*) on, ten regular characters use the redesigned [v2 artwork](v2/README_en.md). Astra and Sol keep their classic portraits. The same folder includes new characters from episodes 13 and 15 and the new GPT-6.3 design.
 
 ## Episode 14 outfits
 
-Two outfits ("plaid-shirt veteran" and "suit newcomer") with portraits and expression sheets for the 8 characters of episode 14 (*Elevator Minefield*) are in [outfits/elevator/](outfits/elevator/README.md) (documentation in Chinese).
+Two outfits ("plaid-shirt veteran" and "suit newcomer") with portraits and expression sheets for seven characters from episode 14 (*Elevator Minefield*) are in [outfits/elevator/](outfits/elevator/README.md) (documentation in Chinese).
 
 ## Special: *Mingjiangsha* generals
 
-The 8 characters of the *Mingjiangsha* Special dressed as generals, with expressions, masked versions, opening and key scenes and props, are in [outfits/mingjiangsha/](outfits/mingjiangsha/README.md) (documentation in Chinese).
+Portraits of seven characters dressed as generals for the *Mingjiangsha* special, along with expressions, masks, scenes and props, are in [outfits/mingjiangsha/](outfits/mingjiangsha/README.md) (documentation in Chinese).
 
 ## Early original characters (episodes 1–7, including *District King*)
 

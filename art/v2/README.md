@@ -2,7 +2,7 @@
 
 # 正式形象 v2（第 11 集起）
 
-第 11 集《回旋镖大作战》起视频里用的这一套角色立绘和表情差分。和上一层 [art/](../README.md)（第 10 集用的那一套）相比，除 GPT 家的 Astra、Sol 和豆包不变外，十位角色重新设计了服装、道具和整体造型，发色、发型和各家的品牌元素保持可辨认。先看 [全家福.jpg](全家福.jpg) 和 [表情差分总览](expressions/总览.jpg)。
+第 11 集《回旋镖大作战》起视频里用的这一套角色立绘和表情差分。和上一层 [art/](../README.md)（第 10 集用的那一套）相比，除 GPT 家的 Astra 和 Sol不变外，十位角色重新设计了服装、道具和整体造型，发色、发型和各家的品牌元素保持可辨认。先看 [全家福.jpg](全家福.jpg) 和 [表情差分总览](expressions/总览.jpg)。
 
 **署名**：角色形象设计参考：小叶子XIYZ（B 站）；美术和制作：喵了个猫了个咪了个猫。以 [MIT 许可](../../LICENSE) 发布，使用时请写上这两行并附本仓库链接。角色名里的模型名和公司名属于各自的权利人，只用来说明角色对应哪个模型，不表示这些公司认可或参与本项目；头上的品牌标志发饰是照各家标志画的。
 
@@ -12,7 +12,7 @@
 |---|---|
 | [portraits/](portraits/) | 23 张角色大版立绘，透明底 PNG：首批 10 位（Opus、Fable、DeepSeek、Gemini、Kimi、GLM、Grok、Qwen、MiMo、Ernie）、第 13 集增补 4 位（Haiku、Sonnet、Luna、Terra）、第 15 集《武林大会》增补 8 位（MiniMax、Motif、Cohere、K2、Sarvam、Mistral、Helium、Opus56）以及 GPT-6.3 新形象（`GPT63.png`） |
 | [portraits_small/](portraits_small/) | 九位的小版（年少版）：Claude、DeepSeek、Gemini、Kimi、GLM、Grok、Qwen、MiMo、Ernie。第 11 集里 Gemini 4 Hydrogen 用的是 `Gemini_小` |
-| [expressions/<角色>/](expressions/) | 26 套表情差分：首批 10 位大版与 `Gemini_小`（1024×1024，大版另含 640×640 `头像.png`），以及后续增补的 15 套 768×768 透明底单张（每套 12 张：`01_常态`、`02_开心`、`03_得意`、`04_生气`、`05_伤心`、`06_震惊`、`07_无语`、`08_思考`、`09_流口水`、`10_头顶铁盆`、`11_尴尬地笑`、`12_犯困`）；[总览.jpg](expressions/总览.jpg)、[Gemini_小_总览.jpg](expressions/Gemini_小_总览.jpg) |
+| [expressions/<角色>/](expressions/) | 25 套表情差分：首批 10 位大版与 `Gemini_小`（1024×1024，大版另含 640×640 `头像.png`），以及后续增补的 14 套 768×768 透明底单张（每套 12 张：`01_常态`、`02_开心`、`03_得意`、`04_生气`、`05_伤心`、`06_震惊`、`07_无语`、`08_思考`、`09_流口水`、`10_头顶铁盆`、`11_尴尬地笑`、`12_犯困`）；[总览.jpg](expressions/总览.jpg)、[Gemini_小_总览.jpg](expressions/Gemini_小_总览.jpg) |
 | [prompts/portraits/](prompts/portraits/)、[prompts/portraits_small/](prompts/portraits_small/) | 大版、小版定稿用的英文提示词原文 |
 | [prompts/expressions/](prompts/expressions/) | 表情差分母版的通用提示词（`表情母版说明.txt`，每位角色再接上自己的设计段），Gemini 小版的逐张提示词和生图记录 |
 | [大小版对照.jpg](大小版对照.jpg)、[全家福.jpg](全家福.jpg) | 预览 |
@@ -26,7 +26,6 @@ GPT 家的经典版 Astra（大）、Sol（小）沿用第 10 集那一套，立
   - `MiniMax`、`Motif`、`Cohere`、`K2`、`Sarvam`、`Helium`、`Opus56` 七位：立绘在 [portraits/](portraits/)，每套 12 张 768×768 表情差分在 [expressions/](expressions/)，由节目组按同一套形象体系设计。
   - `Mistral`：立绘沿用第 7 集《区王争霸》的节目组原创设计（[portraits/Mistral.png](portraits/Mistral.png)），表情差分（[expressions/Mistral/](expressions/Mistral/)，12 张 768×768）为第 15 集按 v2 风格新绘。
   - `Astra`（[expressions/Astra/](expressions/Astra/)，12 张 768×768）：第 15 集正片中 GPT-6.3 实际使用的经典白绿礼服版 v2 风格表情差分。
-  - `Doubao`（[expressions/Doubao/](expressions/Doubao/)，12 张 768×768）：第 15 集使用的节目衍生表情差分（不收录官方原立绘）。**豆包：原形象权利属于其权利人，本仓库仅含节目衍生差分。**
 - **GPT-6.3 新形象（Astra63）**：[portraits/GPT63.png](portraits/GPT63.png)（1024×1536 透明立绘）与配套的 12 张 768×768 表情差分 [expressions/GPT63/](expressions/GPT63/)，由节目组基于小叶子XIYZ 的 GPT 形象体系原创设计。
 
 ## 怎么做的
